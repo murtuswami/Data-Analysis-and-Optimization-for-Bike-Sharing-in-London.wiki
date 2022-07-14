@@ -26,3 +26,18 @@ fg_demand = folium.FeatureGroup(name = "Demand", show = False)
 marker_cluster = MarkerCluster().add_to(fg_demand)
 marker_cluster2 = MarkerCluster().add_to(fg_supply)
 ```
+
+***
+
+Next we iterate through each of the BikeStations and convert the demand value to an Integer. We also set a boolean variable to True or False depending on whether the BikeStation has demand (>0) or supply (<0).
+
+```python
+for x in bikeStations.index:
+        demand = bikeStations['demand'][x]
+        supply = False
+        if demand>0:
+            demand = math.floor(demand)
+        else:
+            demand = abs(math.ceil(demand))
+            supply=True
+```
