@@ -49,7 +49,7 @@ and for days like so
 bikeStations = processOverTime.processTripsOverTime(trips,bikeStations,days,range(1,25),"D")
 ```
 
-### ProcessTripsOverTime Logic 
+## ProcessTripsOverTime Logic 
 
 The function iterates over the input range object like so 
 ```python
