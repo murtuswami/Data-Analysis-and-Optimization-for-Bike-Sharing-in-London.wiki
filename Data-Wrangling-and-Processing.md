@@ -1,4 +1,3 @@
-As a starting point to solving the bike reposition problem, we want to understand how the supply and demand of bikes change at particular bike stations over time. 
 
 We have the following data from the Transport for London API's
 
