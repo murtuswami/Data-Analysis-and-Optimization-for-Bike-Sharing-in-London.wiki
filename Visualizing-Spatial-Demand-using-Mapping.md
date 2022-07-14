@@ -14,3 +14,15 @@ This creates a base map for us to visualize the demand/supply data on.
 # Visualization with Cluster Mapping 
 
 We will use Folium's cluster mapping plugin to visualize the demand and supply at different bike stations. Cluster Mappers groups different points into clusters depending on their location and the zoom level of the map. By plotting each demand/supply as one unit at a particular bike station, we can view how the demand varies across the map. 
+
+***
+
+To start we create two Feature Groups called demand and supply. These groups will allow us to later toggle viewing demand and supply on the map. 
+We add two MarkerCluster objects to each feature group. 
+
+```python
+fg_supply = folium.FeatureGroup(name = "Supply", show = True)
+fg_demand = folium.FeatureGroup(name = "Demand", show = False)
+marker_cluster = MarkerCluster().add_to(fg_demand)
+marker_cluster2 = MarkerCluster().add_to(fg_supply)
+```
