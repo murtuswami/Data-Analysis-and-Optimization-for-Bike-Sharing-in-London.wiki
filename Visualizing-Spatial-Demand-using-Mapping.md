@@ -41,3 +41,25 @@ for x in bikeStations.index:
             demand = abs(math.ceil(demand))
             supply=True
 ```
+
+***
+
+Finally we add a n markers to each BikeStation on the map, where n is the demand/supply. If the supply boolean variable is true we add the marker to the supply marker cluster and vice versa for demand. 
+```python
+if supply:
+            for _ in range(1,demand +1):
+                folium.Marker(
+                location=[bikeStations['lat'][x], bikeStations['lon'][x]],
+                popup=bikeStations['demand'][x],
+                icon=folium.Icon(color='green', prefix='fa',icon='bicycle')
+                ).add_to(marker_cluster2)
+            
+        else:
+            for _ in range(1,demand +1):
+                folium.Marker(
+                location=[bikeStations['lat'][x], bikeStations['lon'][x]],
+                popup=bikeStations['demand'][x],
+                icon=folium.Icon(color='red', prefix='fa',icon='bicycle')
+                ).add_to(marker_cluster)
+```
+
