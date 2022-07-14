@@ -1,9 +1,7 @@
 As a starting point to solving the bike reposition problem, we want to understand how the supply and demand of bikes change at particular bike stations over time. The two relevant axis to analyze over are Temporal and Spatial. An effective way to visualize spatial characteristics are through mapping. 
 
-We have two DataFrames, the bikestation spatial data and trip data with start and end locations corresponding to bike stations. 
+We have two DataFrames, the bike station spatial data and trip data with start and end locations corresponding to bike stations. 
 
-## Creating Base Map
-To start with we want to plot the location of the bike stations over a map of London. To this we will use [Folium](https://python-visualization.github.io/folium/). We create a map with coordinates pointing to Central London and adjust the zoom to an appropriate level. 
 
 ```python
 map = folium.Map(location = [51.5073219, -0.1276474], tiles='cartodbdark_matter' , zoom_start = 13 )
@@ -71,16 +69,34 @@ It then creates a time mask depending on whether it is a 24 hour or week calcula
             timeMaskEnd = (trips['End Date'].dt.hour >= i) & (trips['End Date'].dt.hour < i +1)
             timeMaskStart = (trips['Start Date'].dt.hour >= i) & (trips['Start Date'].dt.hour < i +1)
 ```
-It then counts the number of trips starting and ending at that time frame
+It then counts the number of trips starting and ending at that time frame and takes an average based on the number of weeks/days.
 
 ```python
 endFrame= trips[timeMaskEnd]
 endFrameCounts = endFrame['EndStation Id'].value_counts().to_frame()
 startFrame = trips[timeMaskStart]
 startFrameCounts = startFrame['StartStation Id'].value_counts().to_frame()
+endFrameCounts['EndStation Id'] = average(endFrameCounts['EndStation Id'],av )
+startFrameCounts['StartStation Id'] = average(startFrameCounts['StartStation Id'],av)
 ```
 
+Finally it increments the demand column in the Bike Stations DataFrame using a left merge.
+```python
+endFrameCounts.index = endFrameCounts.index.map(str)
+startFrameCounts.index = startFrameCounts.index.map(str)
+endFrameCounts = endFrameCounts['EndStation Id']
+startFrameCounts = startFrameCounts['StartStation Id']
 
+bikeStations= pd.merge(bikeStations, endFrameCounts, how='left', left_on='id',right_index= True)   
+bikeStations['EndStation Id'] = bikeStations['EndStation Id'].fillna(0)
+bikeStations['demand'] -= bikeStations['EndStation Id']                                            
+bikeStations = bikeStations.drop('EndStation Id',1)                                                
+bikeStations= pd.merge(bikeStations, startFrameCounts, how='left', left_on='id',right_index= True)
+bikeStations['StartStation Id'] = bikeStations['StartStation Id'].fillna(0)
+bikeStations['demand'] += bikeStations['StartStation Id']                                         
+bikeStations = bikeStations.drop('StartStation Id',1)
+```
+At the end of the all iterations we have an estimate of the demand and supply after a certain time frame at each bike station.
 
 
 
