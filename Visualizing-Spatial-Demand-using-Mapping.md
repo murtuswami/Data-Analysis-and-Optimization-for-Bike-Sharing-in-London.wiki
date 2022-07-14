@@ -10,3 +10,7 @@ map = folium.Map(location = [51.5073219, -0.1276474], tiles='cartodbdark_matter'
 This creates a base map for us to visualize the demand/supply data on. 
 
 ![london-base-map](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/LondonBaseMap.png)
+
+# Visualization with Cluster Mapping 
+
+We will use Folium's cluster mapping plugin to visualize the demand and supply at different bike stations. Cluster Mappers groups different points into clusters depending on their location and the zoom level of the map. By plotting each demand/supply as one unit at a particular bike station, we can view how the demand varies across the map. 
