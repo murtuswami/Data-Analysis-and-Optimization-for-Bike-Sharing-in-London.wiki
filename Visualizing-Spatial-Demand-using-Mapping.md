@@ -66,5 +66,5 @@ if supply:
 
 The resultant map allows us to view both the demand and supply by toggling the relevant settings. It also groups the values into clusters and displays the number of excess/demand for bikes in said cluster. We can zoom in to break up the clusters and click on particular clusters to view the number of bikes there. 
 
-![map-demonstration](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/mapDemonstration.gif)
+![map-demonstration](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/bikeDemonstration.gif)
 
