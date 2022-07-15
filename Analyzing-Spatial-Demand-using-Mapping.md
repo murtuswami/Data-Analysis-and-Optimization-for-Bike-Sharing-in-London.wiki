@@ -72,8 +72,14 @@ The resultant map allows us to view both the demand and supply by toggling the r
 
 We now have maps with data for visualizing supply and demand at the end of a day and at the end of the week. Lets first take a look at the daily maps. 
 
+## Daily Demand/Supply
+### Daily Demand
 ![Daily-Demand](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/dailydemand.png)
+
+### Daily Supply
 ![Daily-Supply](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/dailysupply.png)
+
+
 We see that there seems to be more demand outside of the 'central' London, around Westminster in this case. And there is quite a large amount of corresponding supply near the center of London along the Thames. What this suggests is that there are more Bike trips into central London than there are Bike trips out of it. However the daily data is rather limited by the fewer number of bikes. Lets take at the average demand and supply at the end of the week to try and see if these trends still hold. 
 
 
