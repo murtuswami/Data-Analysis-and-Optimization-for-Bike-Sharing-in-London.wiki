@@ -82,6 +82,13 @@ We now have maps with data for visualizing supply and demand at the end of a day
 
 We see that there seems to be more demand outside of the 'central' London, around Westminster in this case. And there is quite a large amount of corresponding supply near the center of London along the Thames. What this suggests is that there are more Bike trips into central London than there are Bike trips out of it. However the daily data is rather limited by the fewer number of bikes. Lets take at the average demand and supply at the end of the week to try and see if these trends still hold. 
 
+## Weekly Supply/Demand 
+
+### Weekly Supply
+![Weekly-Supply](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/supplyweekly.png)
+
+### Weekly Demand
+![Weekly-Demand](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/weeklydemand.png)
 
 The weekly maps follow the same trend, but they give us much more information on spread of demand and supply. As can be seen the supply is still most heavily concentrated around the center of London, these central areas are Soho, Westminster and near Whitechapel/London Bridge. Unlike the previous daily values, that the demand is more spread out than suggested by the daily values. The highest concentration of demand is in the Bayswater and Hoxton areas. However we can observe demand in areas all around London, in particular, the demand seems to form a circle around the central areas of high supply as mentioned above. This supports the hypothesis that the bikes tend to move from outside London into the center. 
 
