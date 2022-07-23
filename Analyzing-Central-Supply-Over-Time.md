@@ -3,7 +3,7 @@ From the [Analyzing Spatial Demand using Mapping](https://github.com/murtuswami/
 We want to understand how the flow of bikes changes at different times. It is not useful just to analyze the overall trips starting and ending at different times. Instead we can create a polygon specifying the excess supply area and analyze trips starting and ending in the different locations at different hours. 
 
 
-# Creating Polygon Plotting Polygon
+# Creating Polygon
 
 We use the polygon from the shapely library to create a geometric area representing central London. The polygon object is used for plotting on the map later and the polygon_geom is spatial co-ordinate data. 
  
