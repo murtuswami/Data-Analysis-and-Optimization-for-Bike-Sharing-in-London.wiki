@@ -99,9 +99,7 @@ We plot the data obtained by the previous code using Seaborn and obtain the foll
 
 ![polygon-supply](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/TripsInOutOfPolyGon.png)
 
-We see a clear pattern in the data. Between 5am-8am and 5pm-7pm there is an overall larger number of trips ending and starting in the polygon. This corresponds to the rush hour traffic before work starts and ends. We also note that there are more trips into the polygon than out during the morning rush hour. There are more trips out of the polygon than into it during the evening rush hour. We can infer that the majority of the trips involve people entering central London during the morning and leaving it during the evening. 
-
-We also plot the cumulative demand over time. 
+We see a clear pattern in the data. Between 5am-8am and 5pm-7pm there is an overall larger number of trips ending and starting in the polygon. This corresponds to the rush hour traffic before work starts and ends. We also note that there are more trips into the polygon than out during the morning rush hour. There are more trips out of the polygon than into it during the evening rush hour. We can infer that the majority of the trips involve people entering central London during the morning and leaving it during the evening. We also plot the cumulative demand over time. 
 
 ![polygon-demand-cum](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/cumulativeDemandPolygon.png)
 
