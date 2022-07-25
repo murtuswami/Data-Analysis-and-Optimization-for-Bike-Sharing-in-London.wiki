@@ -67,4 +67,16 @@ for i in range:
 
 After this we apply some additional logic in order to identify which of these stations start and end in the polygon. 
 
-``
+```python 
+ #trips starting in polygon 
+startFrameCountsInPoly = startFrameCounts.copy().to_frame(name ="count").reset_index()
+m= startFrameCountsInPoly.apply( lambda x:pg.contains(bikeStations.loc[x['index']].geometry),axis=1)
+startFrameCountsInPoly = startFrameCountsInPoly[m]
+
+ #trips ending in polygon 
+endFrameCountsInPoly = endFrameCounts.copy().to_frame(name ="count").reset_index()
+m= endFrameCountsInPoly.apply( lambda x:pg.contains(bikeStations.loc[x['index']].geometry),axis=1)
+endFrameCountsInPoly = endFrameCountsInPoly[m]
+```
+
+What we are doing here is creating a copy of the series containing the counts and id's of all the trips starting and ending in that hour. We then create a mask that filters stations not in the central supply polygon and apply it to the series. 
