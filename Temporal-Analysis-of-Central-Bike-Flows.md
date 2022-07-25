@@ -69,14 +69,27 @@ After this we apply some additional logic in order to identify which of these st
 
 ```python 
  #trips starting in polygon 
-startFrameCountsInPoly = startFrameCounts.copy().to_frame(name ="count").reset_index()
-m= startFrameCountsInPoly.apply( lambda x:pg.contains(bikeStations.loc[x['index']].geometry),axis=1)
-startFrameCountsInPoly = startFrameCountsInPoly[m]
+ startFrameCountsInPoly = startFrameCounts.copy().to_frame(name ="count").reset_index()
+ m= startFrameCountsInPoly.apply( lambda x:pg.contains(bikeStations.loc[x['index']].geometry),axis=1)
+ startFrameCountsInPoly = startFrameCountsInPoly[m]
 
  #trips ending in polygon 
-endFrameCountsInPoly = endFrameCounts.copy().to_frame(name ="count").reset_index()
-m= endFrameCountsInPoly.apply( lambda x:pg.contains(bikeStations.loc[x['index']].geometry),axis=1)
-endFrameCountsInPoly = endFrameCountsInPoly[m]
+ endFrameCountsInPoly = endFrameCounts.copy().to_frame(name ="count").reset_index()
+ m= endFrameCountsInPoly.apply( lambda x:pg.contains(bikeStations.loc[x['index']].geometry),axis=1)
+ endFrameCountsInPoly = endFrameCountsInPoly[m]
 ```
 
 What we are doing here is creating a copy of the series containing the counts and id's of all the trips starting and ending in that hour. We then create a mask that filters stations not in the central supply polygon and apply it to the series. 
+
+
+***
+
+Finally we append the total trips starting and ending in the polygon to their respective arrays (indexed by hour). We also capture the demand inside the polygon at that hour. At the end of the loop we have all the data specified above. 
+
+```python
+ tripsStartingInPoly.append( startFrameCountsInPoly['count'].sum())
+ tripsEndingInPoly.append(endFrameCountsInPoly['count'].sum())
+ demandInPoly =  demandInPoly + startFrameCountsInPoly['count'].sum() - endFrameCountsInPoly['count'].sum()
+ demandInPolyAtTime.append(demandInPoly) 
+```
+
