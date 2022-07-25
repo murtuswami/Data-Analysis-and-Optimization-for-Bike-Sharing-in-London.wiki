@@ -34,6 +34,7 @@ We see that most of the demand occurs outside of the polygon at the end of the w
 
 # Temporal Analysis of Bike Flows in Polygon 
 
+## Data Manipulation Logic
 We want to understand the following
 
 *How many bikes flow in and out of the Polygon at each hour 
@@ -92,4 +93,7 @@ Finally we append the total trips starting and ending in the polygon to their re
  demandInPoly =  demandInPoly + startFrameCountsInPoly['count'].sum() - endFrameCountsInPoly['count'].sum()
  demandInPolyAtTime.append(demandInPoly) 
 ```
-#
+## Graphs and Analysis 
+
+
+
