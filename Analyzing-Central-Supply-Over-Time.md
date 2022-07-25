@@ -19,3 +19,11 @@ def createPoly():
 ```
 
 # Plotting Polygon on Map
+
+We can plot the polygon which captures the central supply area on the map we created in the previous section. First lets take a look at how the polygon captures the weekly supply. 
+
+
+![polygon-supply](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/supplypolygon%20.png)
+
+
+
