@@ -32,3 +32,4 @@ As can be seen the Polygon captures most of the supply within central London. Ne
 We see that most of the demand occurs outside of the polygon at the end of the week. We now have a geometric shape that captures the majority of the supply in central London. We can analyze bike flows into this shape over 24 hours to gain useful insights into the flow of bikes at different times. 
 
 
+# Temporal Analysis of Bike Flows in Polygon 
