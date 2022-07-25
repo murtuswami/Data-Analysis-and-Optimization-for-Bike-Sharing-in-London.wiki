@@ -92,4 +92,4 @@ Finally we append the total trips starting and ending in the polygon to their re
  demandInPoly =  demandInPoly + startFrameCountsInPoly['count'].sum() - endFrameCountsInPoly['count'].sum()
  demandInPolyAtTime.append(demandInPoly) 
 ```
-
+#
