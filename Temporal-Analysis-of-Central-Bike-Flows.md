@@ -33,3 +33,18 @@ We see that most of the demand occurs outside of the polygon at the end of the w
 
 
 # Temporal Analysis of Bike Flows in Polygon 
+
+We want to understand the following
+
+*How many bikes flow in and out of the Polygon at each hour 
+*How does the demand change over time in the Polygon 
+
+To do this we start by gathering the station data, trip data and polygon data. We also convert the station data to a Geopandas DataFrame 
+
+```python
+
+trips,bikeStations = getAndProcessData.getAndProcessData()
+bikeStations = gpd.GeoDataFrame(bikeStations,crs="EPSG:4326",geometry=gpd.points_from_xy(bikeStations.lon, bikeStations.lat) )
+polygon,pg = createCentralSupplyPolygon.createPoly()
+
+```
