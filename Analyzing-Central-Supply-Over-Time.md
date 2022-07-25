@@ -25,5 +25,6 @@ We can plot the polygon which captures the central supply area on the map we cre
 
 ![polygon-supply](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/supplypolygon%20.png)
 
+As can be seen the Polygon captures most of the supply within central London. Next lets take a look at the same polygon with respect to demand. 
 
-
+![polygon-demand](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/demandpolygon.png)
