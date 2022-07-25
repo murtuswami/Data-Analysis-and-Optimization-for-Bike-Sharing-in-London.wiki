@@ -105,6 +105,6 @@ We also plot the cumulative demand over time.
 
 ![polygon-demand-cum](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/cumulativeDemandPolygon.png)
 
-
+Notice that the polygon almost never has demand for bikes as denoted by the negative demand value. We also see a sharp increase in the supply (supply is negative demand) during the morning rush hour period. We also see a decrease in supply during the evening rush hour, which corresponds to trips out of the polygon as seen in the previous graph. However the decrease at the evening rush hour is not enough to offset the supply incoming from the morning rush hour. This implies that there are more bikes coming in during the morning rush hour than there are bikes leaving during the evening rush hour. 
 
 
