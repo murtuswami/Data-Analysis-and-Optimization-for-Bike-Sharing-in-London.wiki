@@ -95,5 +95,11 @@ Finally we append the total trips starting and ending in the polygon to their re
 ```
 ## Graphs and Analysis 
 
+We plot the data obtained by the previous code using Seaborn and obtain the following. 
+
+![polygon-supply](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/TripsInOutOfPolyGon.png)
+
+
+
 
 
