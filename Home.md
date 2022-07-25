@@ -4,7 +4,7 @@ The purpose of this project is to analyze trends on bicycle movements in  London
 
 We start the project off by performing Data Analysis using publicly available locational and trip data from bike sharing apps. 
 
-We first perform [data wrangling] (https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/wiki/Data-Wrangling-and-Processing)to clean the data and get it into a format appropriate for analysis.
+We first perform [data wrangling](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/wiki/Data-Wrangling-and-Processing)to clean the data and get it into a format appropriate for analysis.
 
 Next we  [introduce a method for estimating demand and supply ](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/wiki/Estimating-Demand-and-Supply-at-Different-Time-Intervals)of different Bike Stations at different time intervals.
 
