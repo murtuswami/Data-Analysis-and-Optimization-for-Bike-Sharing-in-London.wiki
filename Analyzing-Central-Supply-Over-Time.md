@@ -28,3 +28,7 @@ We can plot the polygon which captures the central supply area on the map we cre
 As can be seen the Polygon captures most of the supply within central London. Next lets take a look at the same polygon with respect to demand. 
 
 ![polygon-demand](https://github.com/murtuswami/Data-Analysis-and-Optimization-for-Bike-Sharing-in-London/blob/main/Data%20Analysis/demandpolygon.png)
+
+We see that most of the demand occurs outside of the polygon at the end of the week. We now have a geometric shape that captures the majority of the supply in central London. We can analyze bike flows into this shape over 24 hours to gain useful insights into the flow of bikes at different times. 
+
+
