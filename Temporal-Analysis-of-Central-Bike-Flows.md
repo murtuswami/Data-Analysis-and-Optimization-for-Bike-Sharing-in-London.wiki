@@ -48,3 +48,23 @@ bikeStations = gpd.GeoDataFrame(bikeStations,crs="EPSG:4326",geometry=gpd.points
 polygon,pg = createCentralSupplyPolygon.createPoly()
 
 ```
+
+***
+
+Next we use similar logic to the one used for processing the daily/weekly trips for mapping. We iterate over 24 hours and apply a time mask at each step.
+
+```python
+for i in range:
+    timeMaskEnd = (trips['End Date'].dt.hour >= i) & (trips['End Date'].dt.hour < i +1)
+    timeMaskStart = (trips['Start Date'].dt.hour >= i) & (trips['Start Date'].dt.hour < i +1)
+    endFrame= trips[timeMaskEnd]
+    endFrameCounts = endFrame['EndStation Id'].value_counts()
+    startFrame = trips[timeMaskStart]
+    startFrameCounts = startFrame['StartStation Id'].value_counts()
+````
+
+***
+
+After this we apply some additional logic in order to identify which of these stations start and end in the polygon. 
+
+``
